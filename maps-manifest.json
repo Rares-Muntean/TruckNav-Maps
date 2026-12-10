@@ -1,42 +1,42 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2026-12-10T10:59:19Z",
+    "generatedAt":  "2026-12-10T11:06:58Z",
     "maps":  {
                  "promods-canada":  {
                                         "id":  "promods-canada",
-                                        "zipSha256":  "2fc44a03d90e76d4803d1cfd4394707fa50d1f826571f7a7c8877a4c10fbaa42",
-                                        "updatedAt":  "2026-11-30T11:50:44Z",
-                                        "contentHash":  "743e2bb6acb945abda308f66a81c18e7ab99118b21ee5e51d391e0243d0e0550",
+                                        "zipSha256":  "4cad1d9351c75fba8bff3ee3085b1ed926c92ebc69bab48ebf26371f62db8df7",
+                                        "updatedAt":  "2026-12-10T11:06:58Z",
+                                        "contentHash":  "7dc18181dc6b2ae3e5b36e7f399277a41066728208d15dbf28bc2c4037e86fcb",
                                         "minAppVersion":  "0.6.0",
                                         "urls":  [
-                                                     "https://trucknavapp.com/promods-canada.zip?v=2fc44a03",
+                                                     "https://trucknavapp.com/promods-canada.zip?v=4cad1d93",
                                                      "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/promods-canada.zip"
                                                  ],
-                                        "size":  59101297
+                                        "size":  59281098
                                     },
                  "ets2-core-combo":  {
                                          "id":  "ets2-core-combo",
-                                         "zipSha256":  "c6e8f9d1a8f9ea514b8734352ff8aa89ebbb54bc3c8fe799d97d27281d1836a3",
-                                         "updatedAt":  "2026-11-30T11:50:44Z",
-                                         "contentHash":  "431f2c4daa1686dcf5bc04d21325ef1c2c055916b19fb245e4ce0992cdfedb80",
+                                         "zipSha256":  "fc82e7dcea4cd8998c0955bc1b85fe9ff190cdca484dbfa7eb62b6bd57b5bb3d",
+                                         "updatedAt":  "2026-12-10T11:06:58Z",
+                                         "contentHash":  "0a02eb9d0b9ca8f5d1af4691bfc7f717c43961c76429db73e843fc8e7217cf1b",
                                          "minAppVersion":  "0.6.0",
                                          "urls":  [
-                                                      "https://trucknavapp.com/ets2-core-combo.zip?v=c6e8f9d1",
+                                                      "https://trucknavapp.com/ets2-core-combo.zip?v=fc82e7dc",
                                                       "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/ets2-core-combo.zip"
                                                   ],
-                                         "size":  96911580
+                                         "size":  97346786
                                      },
                  "euroadnet":  {
                                    "id":  "euroadnet",
-                                   "zipSha256":  "7e4b46cf28a88c87aba6a77c4739019fcffe93387500f3e538017b3897828dce",
-                                   "updatedAt":  "2026-11-30T11:50:44Z",
-                                   "contentHash":  "1146f075df20d56658da59d6851038f1b5de49c1e1bb51d0fb0ca3d9adfb1c65",
+                                   "zipSha256":  "671c29a2f4babab2692ca77dc059eb500f9af633010e446ab66489d17b58f489",
+                                   "updatedAt":  "2026-12-10T11:06:58Z",
+                                   "contentHash":  "6402bb89c6394ffbc4d262f8681295debd971b12eff47305eddc7bec85cb7d7f",
                                    "minAppVersion":  "0.6.0",
                                    "urls":  [
-                                                "https://trucknavapp.com/euroadnet.zip?v=7e4b46cf",
+                                                "https://trucknavapp.com/euroadnet.zip?v=671c29a2",
                                                 "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/euroadnet.zip"
                                             ],
-                                   "size":  63104172
+                                   "size":  63366348
                                },
                  "grand-utopia":  {
                                       "id":  "grand-utopia",
@@ -52,147 +52,147 @@
                                   },
                  "ets2":  {
                               "id":  "ets2",
-                              "zipSha256":  "0f23745c3e154d677e77c47a118eb0c4e8641bb6f86578df876a6a00572e9035",
-                              "updatedAt":  "2026-11-30T11:50:44Z",
-                              "contentHash":  "2a25fd5e06139cd1339c2f6d5fb3a65fb5cd9bb2b2f428cec69c34b44029319e",
+                              "zipSha256":  "43078229242c84f3067bfda9c1984f8456bf2576f2e940f203c0a3ccf9bb0ffc",
+                              "updatedAt":  "2026-12-10T11:06:58Z",
+                              "contentHash":  "4ae6d7e6c28dbec2f89e0e85ee2229b1444fabfbcd0ec80c2f423dad46551d40",
                               "minAppVersion":  "0.6.0",
                               "urls":  [
-                                           "https://trucknavapp.com/ets2.zip?v=0f23745c",
+                                           "https://trucknavapp.com/ets2.zip?v=43078229",
                                            "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/ets2.zip"
                                        ],
-                              "size":  61948832
+                              "size":  62203370
                           },
                  "more-european-cities":  {
                                               "id":  "more-european-cities",
-                                              "zipSha256":  "ef59520c1e0e108c65c5abacab47b8c93041d4d98853609313ef364094f905b2",
-                                              "updatedAt":  "2026-11-30T11:50:44Z",
-                                              "contentHash":  "7114d316536e7b0f2b7205b354d47568a145e036b49ab7c7df9217dcae64f044",
+                                              "zipSha256":  "c4834a18a642e7c3eaf3fed84a5dc0c04f763dcfa38929bed42a952c6ce84da3",
+                                              "updatedAt":  "2026-12-10T11:06:58Z",
+                                              "contentHash":  "a56cf3452d25e861f07c837c45cb1fc5eee889417346247783810bdf3a3076bd",
                                               "minAppVersion":  "0.6.0",
                                               "urls":  [
-                                                           "https://trucknavapp.com/more-european-cities.zip?v=ef59520c",
+                                                           "https://trucknavapp.com/more-european-cities.zip?v=c4834a18",
                                                            "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/more-european-cities.zip"
                                                        ],
-                                              "size":  58923038
+                                              "size":  59169428
                                           },
                  "ro-extended":  {
                                      "id":  "ro-extended",
-                                     "zipSha256":  "5284b88247eb4622e1110eb409b3f50e5aed8d7647d363dbb7eb26eff86577af",
-                                     "updatedAt":  "2026-11-30T11:50:44Z",
-                                     "contentHash":  "3b92737aad0c9606cfc2e8b6b9aaabb10428b7af635e46105623faf3632c354c",
+                                     "zipSha256":  "2fd2c15e150c01188a91519c841d090ad9ccd38f8a5436087be7747bb04c6c1c",
+                                     "updatedAt":  "2026-12-10T11:06:58Z",
+                                     "contentHash":  "d27a1ad65743fa92d7b9d968c50145fe2b5c0f3c70bc851224aaec1a27a543ee",
                                      "minAppVersion":  "0.6.0",
                                      "urls":  [
-                                                  "https://trucknavapp.com/ro-extended.zip?v=5284b882",
+                                                  "https://trucknavapp.com/ro-extended.zip?v=2fd2c15e",
                                                   "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/ro-extended.zip"
                                               ],
-                                     "size":  70136997
+                                     "size":  70459174
                                  },
                  "rusmap":  {
                                 "id":  "rusmap",
-                                "zipSha256":  "b3ca35768215cfd2c7a07dcae680d871238a4be45a08dba508f3c1529b6d69aa",
-                                "updatedAt":  "2026-11-30T11:50:44Z",
-                                "contentHash":  "c7e683a735204fe05638d08fc2539967956237c77f79736ea439773fa031d91d",
+                                "zipSha256":  "d23e23fcdef9bdbc28e86178e953c361390c988593ab171d974f0d39d7aa72a0",
+                                "updatedAt":  "2026-12-10T11:06:58Z",
+                                "contentHash":  "f562992ebc22c8bff3fa51b96502a154931af1df4cd8d2c22e4ad4fc421e6501",
                                 "minAppVersion":  "0.6.0",
                                 "urls":  [
-                                             "https://trucknavapp.com/rusmap.zip?v=b3ca3576",
+                                             "https://trucknavapp.com/rusmap.zip?v=d23e23fc",
                                              "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/rusmap.zip"
                                          ],
-                                "size":  69397759
+                                "size":  69692054
                             },
                  "reforma-sierra-nevada":  {
                                                "id":  "reforma-sierra-nevada",
-                                               "zipSha256":  "81ef92d787f0cfd36543bf1f5a4a9d0d62fc5a442522d27a2fc6429adb9881c4",
-                                               "updatedAt":  "2026-11-30T11:50:44Z",
-                                               "contentHash":  "12ed0bd106f695148c7fb40277c9cb45f3ff8b8f9441d13dac1e65b739142978",
+                                               "zipSha256":  "a7cc524de6a1ed79a90ed9183fae28535041c7805e8ac6f958263fffa1fee7c5",
+                                               "updatedAt":  "2026-12-10T11:06:58Z",
+                                               "contentHash":  "6d4e4d778bf9ee8f546ddc05e44d7b85c411b71a2e10c9d2e45a1ac7107d07f6",
                                                "minAppVersion":  "0.6.0",
                                                "urls":  [
-                                                            "https://trucknavapp.com/reforma-sierra-nevada.zip?v=81ef92d7",
+                                                            "https://trucknavapp.com/reforma-sierra-nevada.zip?v=a7cc524d",
                                                             "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/reforma-sierra-nevada.zip"
                                                         ],
-                                               "size":  56275078
+                                               "size":  56445535
                                            },
                  "ats":  {
                              "id":  "ats",
-                             "zipSha256":  "690b7faec55a80471dbd8e70f2ab308d0eea7887bf7eedfe4c44fb9eeb261b4a",
-                             "updatedAt":  "2026-11-30T11:50:44Z",
-                             "contentHash":  "61e9d45110c50a285d6d8f45c9e4a7f86e676918f6c3a36cb62a0be39e5c0c38",
+                             "zipSha256":  "c13d405cc8db61cbafc325a6616989c919e473ca21f31323f57de51497eec68c",
+                             "updatedAt":  "2026-12-10T11:06:58Z",
+                             "contentHash":  "48bc31c1e49da23c04fc5ab9f91c64296e631309e2ddd1055589f1d94799892c",
                              "minAppVersion":  "0.6.0",
                              "urls":  [
-                                          "https://trucknavapp.com/ats.zip?v=690b7fae",
+                                          "https://trucknavapp.com/ats.zip?v=c13d405c",
                                           "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/ats.zip"
                                       ],
-                             "size":  54299471
+                             "size":  54469675
                          },
                  "ats-na-mega-combo":  {
                                            "id":  "ats-na-mega-combo",
-                                           "zipSha256":  "68ffb9b13db9dd4edffc4ad97260e95b0f580465d85d58229ff9f9559d1c5f17",
-                                           "updatedAt":  "2026-11-30T11:50:44Z",
-                                           "contentHash":  "14b639c7e6b0a0715988ad27144535ea08e4f58b11b7bef663dd0b5902df074e",
+                                           "zipSha256":  "d3d6d15ee591411ee3a662fbc11bbedc3203d58a731b95d4ec69c99d9c9154c0",
+                                           "updatedAt":  "2026-12-10T11:06:58Z",
+                                           "contentHash":  "ce1ef9094879a809a9803bf19ea739b2e19e7462e4ee4db03647440b55eda6e8",
                                            "minAppVersion":  "0.6.0",
                                            "urls":  [
-                                                        "https://trucknavapp.com/ats-na-mega-combo.zip?v=68ffb9b1",
+                                                        "https://trucknavapp.com/ats-na-mega-combo.zip?v=d3d6d15e",
                                                         "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/ats-na-mega-combo.zip"
                                                     ],
-                                           "size":  106837491
+                                           "size":  107212348
                                        },
                  "reforma":  {
                                  "id":  "reforma",
-                                 "zipSha256":  "fb53467a30537bbab8b464ad8fa092a55e0324761207fa88b5bb9d3ece3926f0",
-                                 "updatedAt":  "2026-11-30T11:50:44Z",
-                                 "contentHash":  "c0ff72f1bba6d894ba0e9af8890cd7c2368ac5be339348165c50cc9440f4f1ac",
+                                 "zipSha256":  "27fa6e4e74505ab77e488d95e373ac1adea51f3b04999ecb7eff53e70cc34b19",
+                                 "updatedAt":  "2026-12-10T11:06:58Z",
+                                 "contentHash":  "c41d4f931efefe37b2f162aaecfb40dcb756f50db19a2d2aa27d3a27ac19bd49",
                                  "minAppVersion":  "0.6.0",
                                  "urls":  [
-                                              "https://trucknavapp.com/reforma.zip?v=fb53467a",
+                                              "https://trucknavapp.com/reforma.zip?v=27fa6e4e",
                                               "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/reforma.zip"
                                           ],
-                                 "size":  71918870
+                                 "size":  72161167
                              },
                  "ats-west-combo":  {
                                         "id":  "ats-west-combo",
-                                        "zipSha256":  "2180e6da031583cb70a6fac9375088ed881ff1d41d45a900827097065b6601ab",
-                                        "updatedAt":  "2026-11-30T11:50:44Z",
-                                        "contentHash":  "930532eb87582735ba0777ecf0e020e873f9f44b28efa86b714aafba61924c33",
+                                        "zipSha256":  "77451b08432c26167761833a58e4fcfcce05d6f120d4dc0d5b0a0988a4af4755",
+                                        "updatedAt":  "2026-12-10T11:06:58Z",
+                                        "contentHash":  "34fef9d72467052fcf62502d6fb4038de1e6fd624688e88ed3026b80e8475875",
                                         "minAppVersion":  "0.6.0",
                                         "urls":  [
-                                                     "https://trucknavapp.com/ats-west-combo.zip?v=2180e6da",
+                                                     "https://trucknavapp.com/ats-west-combo.zip?v=77451b08",
                                                      "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/ats-west-combo.zip"
                                                  ],
-                                        "size":  76897162
+                                        "size":  77149479
                                     },
                  "promods-europe":  {
                                         "id":  "promods-europe",
-                                        "zipSha256":  "abab6dd54d0280022e692c2557091616001257da7120c872a236d634135ccf54",
-                                        "updatedAt":  "2026-11-30T11:50:44Z",
-                                        "contentHash":  "7cac3513f466fb05247b0b5cd23169a5e758f6b10e13479e3ad958651f042e3d",
+                                        "zipSha256":  "6d3b71190ad2fa0be292cfd9e4fc302feefedbd348c3d521e114d228567649ef",
+                                        "updatedAt":  "2026-12-10T11:06:58Z",
+                                        "contentHash":  "0779dbb934bbf3f1db875b829cdaa10ccf07c653e57f70f2395c28719376e62c",
                                         "minAppVersion":  "0.6.0",
                                         "urls":  [
-                                                     "https://trucknavapp.com/promods-europe.zip?v=abab6dd5",
+                                                     "https://trucknavapp.com/promods-europe.zip?v=6d3b7119",
                                                      "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/promods-europe.zip"
                                                  ],
-                                        "size":  84566257
+                                        "size":  84921627
                                     },
                  "ats-expansion":  {
                                        "id":  "ats-expansion",
-                                       "zipSha256":  "c054739117721258216fed00f5eb2bd1baba92aa9e8f5a1e63f1903da5f2e97d",
-                                       "updatedAt":  "2026-11-30T11:50:44Z",
-                                       "contentHash":  "ed0a46d0584bbd399ff528d193ccde88c70cf0656c9c272a80555bfbe6f0c6b5",
+                                       "zipSha256":  "7369e1b477cbfe19b59e3c92a696e1b9bd621b9c6fc70aae046706f5edcf177f",
+                                       "updatedAt":  "2026-12-10T11:06:58Z",
+                                       "contentHash":  "b59d6655e72679c45351c5c6f0c32f2269909ffd29c03942277e85a41514343f",
                                        "minAppVersion":  "0.6.0",
                                        "urls":  [
-                                                    "https://trucknavapp.com/ats-expansion.zip?v=c0547391",
+                                                    "https://trucknavapp.com/ats-expansion.zip?v=7369e1b4",
                                                     "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/ats-expansion.zip"
                                                 ],
-                                       "size":  57051405
+                                       "size":  57215108
                                    },
                  "coast-to-coast":  {
                                         "id":  "coast-to-coast",
-                                        "zipSha256":  "c924c495916298023f005230537e39217f08697cf72e24a445f0e3a496c08927",
-                                        "updatedAt":  "2026-11-30T11:50:44Z",
-                                        "contentHash":  "1de992dc707f0953d49049608c2113604176e81043426e57057e26579d3bea88",
+                                        "zipSha256":  "49f26f42fe16f7379d4b6adcafcb10997b8f54cd64badfa8695baa6b0a61fc13",
+                                        "updatedAt":  "2026-12-10T11:06:58Z",
+                                        "contentHash":  "9c8abd00f4af3e617a43d5da663308e3af86bc98bd1d92044250355fc1fbf5e8",
                                         "minAppVersion":  "0.6.0",
                                         "urls":  [
-                                                     "https://trucknavapp.com/coast-to-coast.zip?v=c924c495",
+                                                     "https://trucknavapp.com/coast-to-coast.zip?v=49f26f42",
                                                      "https://github.com/Rares-Muntean/TruckNav-Maps/releases/download/map-assets/coast-to-coast.zip"
                                                  ],
-                                        "size":  68877709
+                                        "size":  69099564
                                     }
              }
 }
